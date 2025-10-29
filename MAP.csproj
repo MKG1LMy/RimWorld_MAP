@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CE00A3D5-B687-454B-8BF0-759F7772B7D7}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MAP</RootNamespace>
+    <AssemblyName>MAP</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>C:\Program Files %28x86%29\Steam\steamapps\common\RimWorld\Mods\Mechanoid_Addition_Programme\1.5\Assemblies\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2009463077\Current\Assemblies\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="HarmonyMod">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2009463077\Current\Assemblies\HarmonyMod.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Infiniteimplant\LogicalCalculator\HediffCompProperties_LogicalCalculator.cs" />
+    <Compile Include="Infiniteimplant\LogicalCalculator\HediffComp_LogicalCalculator.cs" />
+    <Compile Include="Infiniteimplant\ShortWaveCommunicator\Patch_ShortWaveCommunicator.cs" />
+    <Compile Include="MAP_Building\MAP_Server\CompProperties_Server.cs" />
+    <Compile Include="MAP_Building\MAP_Server\CompServer.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\Comp\CompProperties_ReplacePower.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\Comp\CompProperties_SelfDestruct.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\Comp\CompReplacePower.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\Comp\CompSelfDestruct.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\Comp\Energy_SoundDefOf.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\ReplaceEnergyJob\JobDefOf_EnergyMilitor.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\ReplaceEnergyJob\JobDriver_ReplaceEnergyByEnergyMilitor.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\ReplaceEnergyJob\JobGiver_GetEnergy_Patch.cs" />
+    <Compile Include="MAP_Mechanoid\EnergyMilitor\ReplaceEnergyJob\WorkGiver_ReplaceEnergyByEnergyMilitor.cs" />
+    <Compile Include="MAP_Mechanoid\Imitator\CompAbilityEffect_EmulateHuman.cs" />
+    <Compile Include="MAP_Mechanoid\Imitator\CompAbilityEffect_ProceduralDischarge.cs" />
+    <Compile Include="MAP_Mechanoid\Imitator\CompProperties_EmulateHuman.cs" />
+    <Compile Include="MAP_Mechanoid\Imitator\CompProperties_ProceduralDischarge.cs" />
+    <Compile Include="MAP_Mechanoid\Imitator\Hediff_Imitator.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\List_Defname.cs" />
+    <Compile Include="MAP_ModDefof.cs" />
+    <Compile Include="MAP_ModSettings.cs" />
+    <Compile Include="WorkByMech\BasicByMech\WorkGiver_ExtractSkullByMech.cs" />
+    <Compile Include="WorkByMech\ChildCareByMech\JobDefOfCCB_Modified.cs" />
+    <Compile Include="WorkByMech\ChildCareByMech\JobDriver_ChildCareTechByMech.cs" />
+    <Compile Include="WorkByMech\ChildCareByMech\WorkGiver_ChildCareTechByMech.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\CompBuff\CompCommanderBuff.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\CompBuff\CompProperties_CommanderBuff.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_CaravanUtility_IsOwner.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_Caravan_CarryTracker_CalculatePawnsWhoCanCarry.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\CompSkillToOverseer\CompCommanderSkillToOverseer.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\CompSkillToOverseer\CompProperties_CommanderToHumanlike.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_CanReformNow.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_CheckForErrors.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_JobDriver_PrepareCaravan_GatherItems.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_LordToil_PrepareCaravan.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_Pawn_SkillTracker_SkillsTick.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_StatExtension_GetStatValue.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\patch\Patch_TaleRecorder.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\RangeControl\CompCommanderControRanger.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\RangeControl\CompProperties_CommanderControlRange.cs" />
+    <Compile Include="MAP_Mechanoid\Commander\RangeControl\Patch_CommanderControlRange.cs" />
+    <Compile Include="Infiniteimplant\InfiniteBandWidth\GameComponent_MAP_BandWidth.cs" />
+    <Compile Include="Infiniteimplant\InfiniteBandWidth\HediffCompProperties_InfiniteBandWidth.cs" />
+    <Compile Include="Infiniteimplant\InfiniteBandWidth\HediffComp_InfiniteBandWidth.cs" />
+    <Compile Include="Infiniteimplant\InfiniteBandWidth\WorldComponent_MAP_BandWidth.cs" />
+    <Compile Include="Infiniteimplant\InfiniteHemogen\HediffCompProperties_InfiniteHemogen.cs" />
+    <Compile Include="Infiniteimplant\InfiniteHemogen\HediffComp_InfiniteHemogen.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechPower\HediffCompProperties_InfiniteMechPower.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechPower\HediffComp_InfiniteMechPower.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechPower\WorldComponent_MAP_MechPower.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechRepair\HediffCompProperties_InfiniteMechRepair.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechRepair\HediffComp_InfiniteMechRepair.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechRepair\WorldComponent_MAP_MechRepair.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechWork\HediffCompProperties_InfiniteMechWork.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechWork\HediffComp_InfiniteMechWork.cs" />
+    <Compile Include="Infiniteimplant\InfiniteMechWork\WorldComponent_MAP_MechWork.cs" />
+    <Compile Include="Infiniteimplant\InfinitePsyFocus\HediffCompProperties_InfinitePsyFocus.cs" />
+    <Compile Include="Infiniteimplant\InfinitePsyFocus\HediffComp_InfinitePsyFocus.cs" />
+    <Compile Include="Infiniteimplant\MoreWorkSkill\HediffCompProperties_MoreWorkSkill.cs" />
+    <Compile Include="Infiniteimplant\MoreWorkSkill\HediffComp_MoreWorkSkill.cs" />
+    <Compile Include="MAP_Mod.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\CompStoryBodyType\CompDollBodyType.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\CompStoryBodyType\CompProperties_DollBodyType.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\Patch\Patch_CanDrawNow.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\Patch\Patch_ChoicesAtFor.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\Patch\Patch_CanControlColonist.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\PawnRenderTreeDoll\PawnRenderNodeWorker_Doll_HeadMask.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\PawnRenderTreeDoll\PawnRenderNodeWorker_DollHead.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\PawnRenderTreeDoll\PawnRenderNode_Doll_HeadMask.cs" />
+    <Compile Include="MAP_Mechanoid\TacticalDoll\PawnRenderTreeDoll\PawnRenderNode_Doll.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDefOfTBM_Modified.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDriver_GatherAnimalBodyResourcesByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDriver_MilkByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDriver_ReleaseAnimalToWildByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDriver_ShearByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDriver_TameByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\JobDriver_TrainByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\WorkGiver_GatherAnimalBodyResourcesByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\WorkGiver_MilkByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\WorkGiver_ReleaseAnimalsToWildByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\WorkGiver_ShearByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\WorkGiver_TameByMech.cs" />
+    <Compile Include="WorkByMech\TrainByMech\WorkGiver_TrainByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDefOfWBM_Modified.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDriver_ActivitySuppressionByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDriver_ChatWithPrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDriver_ConvertPrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDriver_EnslavePrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDriver_InterrogatePrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\JobDriver_SuppressSlaveByMech.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="WorkByMech\WardenByMech\TryInteractWithByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\WorkGiver_ActivitySuppressionByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\WorkGiver_ChatWithPrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\WorkGiver_ConvertPrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\WorkGiver_EnslavePrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\WorkGiver_InterrogatePrisonerByMech.cs" />
+    <Compile Include="WorkByMech\WardenByMech\WorkGiver_SuppressSlaveByMech.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
